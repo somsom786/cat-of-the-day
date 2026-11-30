@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-11-30 (cat #446)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-11-30/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0446.webp&quot; alt=&quot;System Failure: Face Not Loaded&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;System Failure: Face Not Loaded&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; One Manx legend says Noah shut the Ark door on the last-arriving cat’s tail. &lt;em&gt;The origin story blames a historic boarding delay.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0446.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-11-29 (cat #694)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-11-29/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0134.webp&quot; alt=&quot;This is how you prove your dominance.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;This is how you prove your dominance.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Scratching helps remove worn outer claw sheaths. &lt;em&gt;The manicure is structural.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0134.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-10-31 (cat #687)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-10-31/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-10-31/</guid>
-      <pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0687.webp&quot; alt=&quot;HR memo: stop the staring.&quot; width=&quot;828&quot; height=&quot;1077&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;HR memo: stop the staring.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Most domestic cats can retract their claws when the claws are not in use. &lt;em&gt;The knives come with storage.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0687.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
