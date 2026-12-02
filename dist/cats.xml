@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-02 (cat #452)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-02/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-02/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0452.webp&quot; alt=&quot;Duchess of the Pink Room.&quot; width=&quot;1188&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Duchess of the Pink Room.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats can prefer different bowl shapes, water locations, or moving water. &lt;em&gt;Hydration comes with user-interface testing.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0452.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-01 (cat #792)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-01/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0157.webp&quot; alt=&quot;The shrubbery judges your landscaping.&quot; width=&quot;833&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The shrubbery judges your landscaping.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Bubastis in the Nile Delta was the principal cult center of Bastet. &lt;em&gt;A whole city placed the cat goddess on the org chart.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0157.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-02 (cat #130)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-02/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-02/</guid>
-      <pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0130.webp&quot; alt=&quot;System rebooting. Please do not disturb.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;System rebooting. Please do not disturb.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Crunchy food automatically cleans every cat’s teeth. &lt;em&gt;Ordinary kibble is not a substitute for dental assessment or appropriate dental care.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0130.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
