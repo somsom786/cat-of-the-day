@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-05 (cat #589)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-05/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-05/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0589.webp&quot; alt=&quot;A very serious gardener.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;A very serious gardener.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats need preformed vitamin A in their diet rather than relying only on plant carotenoids. &lt;em&gt;The carnivore firmware expects the finished ingredient.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0589.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-04 (cat #611)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-04/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0652.webp&quot; alt=&quot;Party hat is mandatory.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Party hat is mandatory.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Every orange cat is male. &lt;em&gt;Orange is sex-linked, so males are common, but orange females absolutely exist.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0652.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-05 (cat #929)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-05/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-05/</guid>
-      <pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0929.webp&quot; alt=&quot;A minor celestial alignment.&quot; width=&quot;1600&quot; height=&quot;900&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;A minor celestial alignment.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Trills and chirps commonly appear in greetings or attention-seeking. &lt;em&gt;A polite little modem connecting.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0929.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
