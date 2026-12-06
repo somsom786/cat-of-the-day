@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-06 (cat #389)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-06/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-06/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0389.webp&quot; alt=&quot;Hiding from the kitchen vacuum.&quot; width=&quot;1600&quot; height=&quot;1200&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Hiding from the kitchen vacuum.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Carnassial teeth act like shears for cutting food. &lt;em&gt;The mouth contains dedicated scissors.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0389.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-05 (cat #589)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-05/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 07 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0565.webp&quot; alt=&quot;Sue me for existing.&amp;quot;.&quot; width=&quot;256&quot; height=&quot;256&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sue me for existing.&amp;quot;.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats require dietary taurine because they cannot make enough for their needs. &lt;em&gt;The nutrient must arrive with dinner.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0565.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-06 (cat #652)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-06/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-06/</guid>
-      <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0652.webp&quot; alt=&quot;Party hat is mandatory.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Party hat is mandatory.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Every orange cat is male. &lt;em&gt;Orange is sex-linked, so males are common, but orange females absolutely exist.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0652.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
