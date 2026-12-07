@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-07 (cat #312)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-07/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-07/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0312.webp&quot; alt=&quot;Defying gravity with a stare.&quot; width=&quot;900&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Defying gravity with a stare.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; Error 404: dignity not found. &lt;em&gt;Cat located successfully.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0312.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-06 (cat #389)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-06/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 08 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0745.webp&quot; alt=&quot;Documentary footage of a murder.&quot; width=&quot;778&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Documentary footage of a murder.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; Personal space is a rule for other people. &lt;em&gt;Cat access remains unrestricted.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0745.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-07 (cat #565)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-07/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-07/</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0565.webp&quot; alt=&quot;Sue me for existing.&amp;quot;.&quot; width=&quot;256&quot; height=&quot;256&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sue me for existing.&amp;quot;.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats require dietary taurine because they cannot make enough for their needs. &lt;em&gt;The nutrient must arrive with dinner.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0565.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
