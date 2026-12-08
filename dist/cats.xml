@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-08 (cat #657)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-08/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-08/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0657.webp&quot; alt=&quot;This hat is my new personality.&quot; width=&quot;1057&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;This hat is my new personality.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Cats cannot be trained. &lt;em&gt;Reward-based training can teach cues, tricks, handling, and useful routines.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0657.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-07 (cat #312)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-07/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0553.webp&quot; alt=&quot;Prophecy foretells doom.&quot; width=&quot;1600&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Prophecy foretells doom.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; Nyan Cat continues through space on obsolete bandwidth. &lt;em&gt;The rainbow has excellent uptime.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0553.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-08 (cat #745)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-08/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-08/</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0745.webp&quot; alt=&quot;Documentary footage of a murder.&quot; width=&quot;778&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Documentary footage of a murder.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; Personal space is a rule for other people. &lt;em&gt;Cat access remains unrestricted.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0745.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
