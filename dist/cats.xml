@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-09 (cat #939)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-09/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-09/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0939.webp&quot; alt=&quot;Snoozing in his red blanket.&quot; width=&quot;1509&quot; height=&quot;953&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Snoozing in his red blanket.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;RUMOR:&lt;/strong&gt; They say witches can travel disguised as black cats. &lt;em&gt;Early modern folklore caused real cats and people terrible harm.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0939.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-08 (cat #657)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-08/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0435.webp&quot; alt=&quot;I am the master of this bathroom.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;I am the master of this bathroom.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Stubbs was celebrated for years as the honorary feline mayor of Talkeetna, Alaska. &lt;em&gt;The title was unofficial; the constituent affection was not.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0435.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-09 (cat #553)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-09/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-09/</guid>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0553.webp&quot; alt=&quot;Prophecy foretells doom.&quot; width=&quot;1600&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Prophecy foretells doom.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; Nyan Cat continues through space on obsolete bandwidth. &lt;em&gt;The rainbow has excellent uptime.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0553.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
