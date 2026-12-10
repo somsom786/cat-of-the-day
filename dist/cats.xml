@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-10 (cat #847)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-10/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-10/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0847.webp&quot; alt=&quot;A very large predator hunting a fly.&quot; width=&quot;971&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;A very large predator hunting a fly.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; A human buried with a cat in Cyprus provides early evidence of a close relationship thousands of years ago. &lt;em&gt;Someone wanted the friendship recorded permanently.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0847.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-09 (cat #939)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-09/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 11 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0604.webp&quot; alt=&quot;Sleeving you is a valid hobby.&quot; width=&quot;1080&quot; height=&quot;1080&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sleeving you is a valid hobby.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Cat Sìth stories often describe a black cat with a white chest patch. &lt;em&gt;One formal bib, several supernatural concerns.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0604.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-10 (cat #435)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-10/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-10/</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0435.webp&quot; alt=&quot;I am the master of this bathroom.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;I am the master of this bathroom.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Stubbs was celebrated for years as the honorary feline mayor of Talkeetna, Alaska. &lt;em&gt;The title was unofficial; the constituent affection was not.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0435.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
