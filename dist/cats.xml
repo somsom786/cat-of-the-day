@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-11 (cat #571)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-11/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0571.webp&quot; alt=&quot;I am a book.&quot; width=&quot;1600&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;I am a book.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Smell can affect whether a cat accepts or rejects food. &lt;em&gt;Dinner faces a nose-led review board.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0571.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-10 (cat #847)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-10/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0892.webp&quot; alt=&quot;prophesied doom in this very face&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;prophesied doom in this very face&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Cats are naturally cold and incapable of affection. &lt;em&gt;Cats form attachments and show affection in individual, sometimes subtle ways.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0892.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-11 (cat #604)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-11/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-11/</guid>
-      <pubDate>Wed, 11 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0604.webp&quot; alt=&quot;Sleeving you is a valid hobby.&quot; width=&quot;1080&quot; height=&quot;1080&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sleeving you is a valid hobby.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Cat Sìth stories often describe a black cat with a white chest patch. &lt;em&gt;One formal bib, several supernatural concerns.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0604.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
