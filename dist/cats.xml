@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-12 (cat #368)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-12/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-12/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0368.webp&quot; alt=&quot;Zzz... dream of tuna clouds.&quot; width=&quot;640&quot; height=&quot;1136&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Zzz... dream of tuna clouds.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Pregnancy means a household must immediately give away its cat. &lt;em&gt;Hygiene, litter precautions, and medical advice manage toxoplasmosis risk without automatic surrender.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0368.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-11 (cat #571)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-11/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0730.webp&quot; alt=&quot;This is my new couch.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;This is my new couch.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;RUMOR:&lt;/strong&gt; They say feeding the cat well before a Norwegian wedding brings sunshine. &lt;em&gt;Wedding-weather folklore accepts payment in dinner.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0730.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-12 (cat #892)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-12/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-12/</guid>
-      <pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0892.webp&quot; alt=&quot;prophesied doom in this very face&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;prophesied doom in this very face&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Cats are naturally cold and incapable of affection. &lt;em&gt;Cats form attachments and show affection in individual, sometimes subtle ways.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0892.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
