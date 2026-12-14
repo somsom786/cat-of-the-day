@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-14 (cat #60)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-14/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0060.webp&quot; alt=&quot;The nose knows the secrets of tuna.&quot; width=&quot;720&quot; height=&quot;1178&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The nose knows the secrets of tuna.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; A sleeping cat is lazy. &lt;em&gt;Rest is normal feline biology and supports short bursts of intense activity.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0060.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-13 (cat #509)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-13/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 15 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0519.webp&quot; alt=&quot;I see you. You&amp;#x27;re in the chair.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;I see you. You&amp;#x27;re in the chair.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Artist Louis Wain became famous for drawings of increasingly humanlike cats. &lt;em&gt;Victorian cats obtained clothes, jobs, and social problems.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0519.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-14 (cat #658)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-14/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-14/</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0658.webp&quot; alt=&quot;I&amp;#x27;ve been here since Tuesday.&quot; width=&quot;1241&quot; height=&quot;1238&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;I&amp;#x27;ve been here since Tuesday.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Pregnant cats should be given bowls of cow’s milk. &lt;em&gt;Pregnancy calls for appropriate complete nutrition and veterinary guidance, not mandatory dairy.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0658.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
