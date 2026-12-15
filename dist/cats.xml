@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-15 (cat #321)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-15/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-15/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0321.webp&quot; alt=&quot;Betrayed by the door&amp;#x27;s design.&quot; width=&quot;720&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Betrayed by the door&amp;#x27;s design.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; A mlem is a lick with excellent public relations. &lt;em&gt;Same tongue, stronger branding.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0321.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-14 (cat #60)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-14/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0358.webp&quot; alt=&quot;Stop looking at me with your eyes.&quot; width=&quot;1125&quot; height=&quot;1122&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Stop looking at me with your eyes.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Palmerston served as Chief Mouser at Britain’s Foreign Office. &lt;em&gt;Diplomacy gained a tuxedo department.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0358.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-15 (cat #519)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-15/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-15/</guid>
-      <pubDate>Sun, 15 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0519.webp&quot; alt=&quot;I see you. You&amp;#x27;re in the chair.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;I see you. You&amp;#x27;re in the chair.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Artist Louis Wain became famous for drawings of increasingly humanlike cats. &lt;em&gt;Victorian cats obtained clothes, jobs, and social problems.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0519.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
