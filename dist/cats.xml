@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-16 (cat #283)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-16/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-16/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0283.webp&quot; alt=&quot;Kitchen emergency: loud protest.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Kitchen emergency: loud protest.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; The external ear funnels sound toward the ear canal. &lt;em&gt;The satellite dish is biological.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0283.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-15 (cat #321)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-15/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0632.webp&quot; alt=&quot;reporting a bug.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;reporting a bug.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats can develop preferences for particular litter textures and box locations. &lt;em&gt;Facilities management is a delicate negotiation.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0632.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-16 (cat #358)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-16/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-16/</guid>
-      <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0358.webp&quot; alt=&quot;Stop looking at me with your eyes.&quot; width=&quot;1125&quot; height=&quot;1122&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Stop looking at me with your eyes.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Palmerston served as Chief Mouser at Britain’s Foreign Office. &lt;em&gt;Diplomacy gained a tuxedo department.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0358.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
