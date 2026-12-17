@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-17 (cat #593)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-17/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0593.webp&quot; alt=&quot;That was a terrible slide.&quot; width=&quot;1600&quot; height=&quot;1200&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;That was a terrible slide.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Islamic traditions frequently praise kindness and cleanliness toward cats. &lt;em&gt;The household animal received a strong cultural endorsement.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0593.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-16 (cat #283)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-16/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0104.webp&quot; alt=&quot;Gravity is a clear violation of contract.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Gravity is a clear violation of contract.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Cats steal a sleeping baby’s breath. &lt;em&gt;This old superstition is not biology; safe infant sleep still means keeping pets out of the sleep space.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0104.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-17 (cat #632)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-17/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-17/</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0632.webp&quot; alt=&quot;reporting a bug.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;reporting a bug.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats can develop preferences for particular litter textures and box locations. &lt;em&gt;Facilities management is a delicate negotiation.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0632.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
