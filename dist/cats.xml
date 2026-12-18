@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-18 (cat #909)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-18/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0909.webp&quot; alt=&quot;They are feasting on my snacks.&quot; width=&quot;1242&quot; height=&quot;1556&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;They are feasting on my snacks.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats have a third eyelid, also called the nictitating membrane. &lt;em&gt;A backup curtain lives in the corner.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0909.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-17 (cat #593)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-17/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0500.webp&quot; alt=&quot;The plan is chaos.&quot; width=&quot;987&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The plan is chaos.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;RUMOR:&lt;/strong&gt; They say dreaming of a cat warns of deceit nearby. &lt;em&gt;Dream books blamed the sleeping cat for waking suspicions.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0500.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-18 (cat #104)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-18/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-18/</guid>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0104.webp&quot; alt=&quot;Gravity is a clear violation of contract.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Gravity is a clear violation of contract.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Cats steal a sleeping baby’s breath. &lt;em&gt;This old superstition is not biology; safe infant sleep still means keeping pets out of the sleep space.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0104.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
