@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-20 (cat #508)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-20/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-20/</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0508.webp&quot; alt=&quot;The villain wears a very stupid helmet.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The villain wears a very stupid helmet.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; One Japanese zodiac folktale says the rat tricked the cat out of attending the heavenly race. &lt;em&gt;The calendar feud allegedly began with bad directions.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0508.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-19 (cat #648)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-19/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0232.webp&quot; alt=&quot;Human error. Desk hazard.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Human error. Desk hazard.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Whisker follicles are richly supplied with nerves. &lt;em&gt;Each antenna has premium wiring.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0232.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-20 (cat #692)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-20/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-20/</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0692.webp&quot; alt=&quot;System error: cat.exe failed to load.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;System error: cat.exe failed to load.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Cats always land on their feet. &lt;em&gt;The righting reflex needs time and cannot make every fall safe.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0692.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
