@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-21 (cat #645)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-21/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0645.webp&quot; alt=&quot;The bed shall be claimed.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The bed shall be claimed.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; Keyboard Cat plays us off another bad decision. &lt;em&gt;The credits begin early.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0645.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-20 (cat #508)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-20/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0651.webp&quot; alt=&quot;You left the drawer open.&quot; width=&quot;832&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;You left the drawer open.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Catnip permanently changes a cat’s personality. &lt;em&gt;The response fades; the underlying cat returns to management.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0651.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-21 (cat #232)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-21/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-21/</guid>
-      <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0232.webp&quot; alt=&quot;Human error. Desk hazard.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Human error. Desk hazard.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Whisker follicles are richly supplied with nerves. &lt;em&gt;Each antenna has premium wiring.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0232.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
