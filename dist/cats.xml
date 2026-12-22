@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-22 (cat #351)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-22/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0351.webp&quot; alt=&quot;Minister of the Broken Door.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Minister of the Broken Door.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; The vomeronasal organ helps cats analyze certain chemical signals. &lt;em&gt;A second smell office handles confidential mail.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0351.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-21 (cat #645)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-21/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0400.webp&quot; alt=&quot;The black hole stares with intent.&quot; width=&quot;1066&quot; height=&quot;596&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The black hole stares with intent.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; Household management has rejected your seating request. &lt;em&gt;The chair remains occupied.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0400.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-22 (cat #651)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-22/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-22/</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0651.webp&quot; alt=&quot;You left the drawer open.&quot; width=&quot;832&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;You left the drawer open.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Catnip permanently changes a cat’s personality. &lt;em&gt;The response fades; the underlying cat returns to management.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0651.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
