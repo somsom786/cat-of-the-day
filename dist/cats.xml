@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-23 (cat #782)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-23/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0782.webp&quot; alt=&quot;The cat has been exiled.&quot; width=&quot;1600&quot; height=&quot;1067&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The cat has been exiled.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; In cat coat terminology, blue is a dilute form of black. &lt;em&gt;The color department named gray after the drama.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0782.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-22 (cat #351)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-22/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0547.webp&quot; alt=&quot;I am not a rug.&quot; width=&quot;1600&quot; height=&quot;1200&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;I am not a rug.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Egyptian artisans made cat-shaped amulets in materials including faience and bronze. &lt;em&gt;Pocket-sized divine supervision was available.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0547.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-23 (cat #400)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-23/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-23/</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0400.webp&quot; alt=&quot;The black hole stares with intent.&quot; width=&quot;1066&quot; height=&quot;596&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The black hole stares with intent.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; Household management has rejected your seating request. &lt;em&gt;The chair remains occupied.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0400.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
