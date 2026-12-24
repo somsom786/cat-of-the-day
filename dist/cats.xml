@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-24 (cat #617)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-24/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-24/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0617.webp&quot; alt=&quot;Customer support is currently unavailable.&quot; width=&quot;1600&quot; height=&quot;1200&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Customer support is currently unavailable.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Rubbing against a person means only ‘pet me.’ &lt;em&gt;Rubbing can combine greeting, contact, and scent deposition.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0617.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-23 (cat #782)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-23/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0954.webp&quot; alt=&quot;Historical treason in fur.&quot; width=&quot;1067&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Historical treason in fur.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Thai manuscripts called Tamra Maew describe auspicious and inauspicious cat types. &lt;em&gt;Historic cat classification arrived with poetry and omens.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0954.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-24 (cat #547)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-24/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-24/</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0547.webp&quot; alt=&quot;I am not a rug.&quot; width=&quot;1600&quot; height=&quot;1200&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;I am not a rug.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Egyptian artisans made cat-shaped amulets in materials including faience and bronze. &lt;em&gt;Pocket-sized divine supervision was available.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0547.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
