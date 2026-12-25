@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-25 (cat #142)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-25/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-25/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0142.webp&quot; alt=&quot;This is not a drill; run.&quot; width=&quot;687&quot; height=&quot;1081&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;This is not a drill; run.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Hairless cats require no grooming. &lt;em&gt;Skin oils still accumulate and routine care remains necessary.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0142.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-24 (cat #617)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-24/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0859.webp&quot; alt=&quot;He stole the raw chicken.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;He stole the raw chicken.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; A stray cat has lived with people, while a feral cat may have had little human socialization. &lt;em&gt;The labels describe history, not moral character.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0859.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-25 (cat #954)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-25/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-25/</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0954.webp&quot; alt=&quot;Historical treason in fur.&quot; width=&quot;1067&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Historical treason in fur.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Thai manuscripts called Tamra Maew describe auspicious and inauspicious cat types. &lt;em&gt;Historic cat classification arrived with poetry and omens.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0954.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
