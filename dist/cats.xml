@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-28 (cat #453)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-28/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0453.webp&quot; alt=&quot;A tragic error in form.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;A tragic error in form.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Play behavior can continue throughout a cat’s life. &lt;em&gt;Adulthood does not revoke spring privileges.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0453.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-27 (cat #241)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-27/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0694.webp&quot; alt=&quot;You are standing in my personal space.&quot; width=&quot;960&quot; height=&quot;1280&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;You are standing in my personal space.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Some ancient bronze cat figures wore modeled earrings and nose rings. &lt;em&gt;Formal portrait day demanded accessories.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0694.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-28 (cat #176)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-28/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-28/</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0176.webp&quot; alt=&quot;Demands a higher quality snack.&quot; width=&quot;960&quot; height=&quot;1280&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Demands a higher quality snack.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MYTH:&lt;/strong&gt; Calico is a cat breed. &lt;em&gt;Calico describes a coat color pattern found across multiple breeds and mixed-breed cats.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0176.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
