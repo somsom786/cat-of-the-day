@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-29 (cat #777)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-29/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0777.webp&quot; alt=&quot;Toilet throne: the only seat.&quot; width=&quot;960&quot; height=&quot;960&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Toilet throne: the only seat.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; The cursor moved, so the hunt begins. &lt;em&gt;Spreadsheet casualties expected.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0777.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-28 (cat #453)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-28/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0446.webp&quot; alt=&quot;System Failure: Face Not Loaded&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;System Failure: Face Not Loaded&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; One Manx legend says Noah shut the Ark door on the last-arriving cat’s tail. &lt;em&gt;The origin story blames a historic boarding delay.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0446.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-11-29 (cat #694)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-11-29/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-11-29/</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0694.webp&quot; alt=&quot;You are standing in my personal space.&quot; width=&quot;960&quot; height=&quot;1280&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;You are standing in my personal space.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Some ancient bronze cat figures wore modeled earrings and nose rings. &lt;em&gt;Formal portrait day demanded accessories.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0694.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
