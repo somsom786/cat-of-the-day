@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2026-12-31 (cat #575)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2026-12-31/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-31/</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0575.webp&quot; alt=&quot;Cosmic alignment achieved.&quot; width=&quot;1200&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cosmic alignment achieved.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cat pregnancy typically lasts about nine weeks. &lt;em&gt;A full litter ships on a brisk schedule.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0575.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2026-12-30 (cat #590)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2026-12-30/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0452.webp&quot; alt=&quot;Duchess of the Pink Room.&quot; width=&quot;1188&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Duchess of the Pink Room.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats can prefer different bowl shapes, water locations, or moving water. &lt;em&gt;Hydration comes with user-interface testing.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0452.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-12-01 (cat #792)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-12-01/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-01/</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0792.webp&quot; alt=&quot;Panic in the living room.&quot; width=&quot;793&quot; height=&quot;1600&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Panic in the living room.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats lap liquid by rapidly lifting a column of fluid with the tongue. &lt;em&gt;Drinking is a high-speed physics demonstration.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0792.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
