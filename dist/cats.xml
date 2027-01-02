@@ -5,8 +5,16 @@
     <link>https://cat-of-the-day.pages.dev/</link>
     <description>A new cat every single day. No exceptions.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://cat-of-the-day.pages.dev/cats.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cat of the Day -- 2027-01-02 (cat #330)</title>
+      <link>https://cat-of-the-day.pages.dev/cat/2027-01-02/</link>
+      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2027-01-02/</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0330.webp&quot; alt=&quot;Sparring coach for the living room.&quot; width=&quot;712&quot; height=&quot;712&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sparring coach for the living room.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;MEME:&lt;/strong&gt; Management requests dinner despite recent dinner. &lt;em&gt;Previous payment was apparently unrelated.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0330.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Cat of the Day -- 2027-01-01 (cat #67)</title>
       <link>https://cat-of-the-day.pages.dev/cat/2027-01-01/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0611.webp&quot; alt=&quot;appealing motion to quench.&quot; width=&quot;720&quot; height=&quot;960&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;appealing motion to quench.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;FACT:&lt;/strong&gt; Cats use distance, posture, scent, and sound to manage social encounters. &lt;em&gt;A complete communications department, mostly ignored by humans.&lt;/em&gt;&lt;/p&gt;</description>
       <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0611.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Cat of the Day -- 2026-12-03 (cat #719)</title>
-      <link>https://cat-of-the-day.pages.dev/cat/2026-12-03/</link>
-      <guid isPermaLink="true">https://cat-of-the-day.pages.dev/cat/2026-12-03/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src=&quot;https://cat-of-the-day.pages.dev/img/full/cat-0719.webp&quot; alt=&quot;The moon just blinked. It was rude.&quot; width=&quot;750&quot; height=&quot;1334&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The moon just blinked. It was rude.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;LORE:&lt;/strong&gt; Hodge, Samuel Johnson’s cat, is memorialized by a bronze statue in London. &lt;em&gt;The dictionary household kept one excellent critic.&lt;/em&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cat-of-the-day.pages.dev/img/thumb/cat-0719.webp" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
